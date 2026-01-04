@@ -11,7 +11,7 @@ import {
 } from "@/components/ui/dropdown-menu"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 
-export default function DashboardHeader({ user }) {
+export default function DashboardHeader({ user, onMenuClick }) {
   const initials = user?.name
     ?.split(" ")
     .map((n) => n[0])
@@ -20,11 +20,14 @@ export default function DashboardHeader({ user }) {
     .slice(0, 2) || "U"
 
   return (
-    <header className="flex items-center justify-between whitespace-nowrap border-b border-[#223c49] px-6 py-3 bg-[#101d23] shrink-0">
+    <header className="flex items-center justify-between whitespace-nowrap border-b border-[#223c49] px-4 md:px-6 py-3 bg-[#101d23] shrink-0">
       {/* Left side */}
       <div className="flex items-center gap-4">
         {/* Mobile menu button */}
-        <button className="lg:hidden p-2 hover:bg-[#223c49] rounded-lg transition-colors">
+        <button
+          onClick={onMenuClick}
+          className="lg:hidden p-2 hover:bg-[#223c49] rounded-lg transition-colors"
+        >
           <span className="material-symbols-outlined text-slate-400">menu</span>
         </button>
 
@@ -33,7 +36,7 @@ export default function DashboardHeader({ user }) {
           <span className="material-symbols-outlined text-slate-500 text-xl">search</span>
           <input
             type="text"
-            placeholder="Search videos, analyses..."
+            placeholder="Search keywords, pages, issues..."
             className="bg-transparent border-none outline-none text-sm text-white placeholder:text-slate-500 w-full"
           />
           <kbd className="hidden lg:flex items-center gap-1 px-2 py-0.5 bg-[#223c49] rounded text-[10px] text-slate-400 font-mono">
@@ -44,11 +47,17 @@ export default function DashboardHeader({ user }) {
 
       {/* Right side */}
       <div className="flex items-center gap-2">
-        {/* Quick Add Video */}
+        {/* Run Audit Button */}
         <button className="hidden sm:flex items-center gap-2 px-4 py-2 bg-primary/10 hover:bg-primary/20 text-primary rounded-xl text-sm font-bold transition-colors">
-          <span className="material-symbols-outlined text-lg">add</span>
-          <span>New Analysis</span>
+          <span className="material-symbols-outlined text-lg">troubleshoot</span>
+          <span>Run Audit</span>
         </button>
+
+        {/* Sync Status */}
+        <div className="hidden md:flex items-center gap-2 px-3 py-2 bg-green-500/10 rounded-xl border border-green-500/20">
+          <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
+          <span className="text-green-500 text-xs font-bold">Synced</span>
+        </div>
 
         {/* Notifications */}
         <button className="p-2.5 hover:bg-[#223c49] rounded-xl relative transition-colors">
@@ -57,12 +66,12 @@ export default function DashboardHeader({ user }) {
         </button>
 
         {/* Help */}
-        <button className="p-2.5 hover:bg-[#223c49] rounded-xl transition-colors">
+        <button className="hidden sm:block p-2.5 hover:bg-[#223c49] rounded-xl transition-colors">
           <span className="material-symbols-outlined text-slate-400">help</span>
         </button>
 
         {/* Divider */}
-        <div className="h-8 w-px bg-[#223c49] mx-2"></div>
+        <div className="h-8 w-px bg-[#223c49] mx-1 md:mx-2"></div>
 
         {/* User menu */}
         <DropdownMenu>
@@ -82,6 +91,19 @@ export default function DashboardHeader({ user }) {
           </DropdownMenuTrigger>
           <DropdownMenuContent align="end" className="w-56 bg-[#182b34] border-[#223c49]">
             <DropdownMenuLabel className="text-white">My Account</DropdownMenuLabel>
+            <DropdownMenuSeparator className="bg-[#223c49]" />
+            <DropdownMenuItem className="text-slate-300 hover:text-white hover:bg-[#223c49] cursor-pointer">
+              <span className="material-symbols-outlined mr-2 text-lg">person</span>
+              <span>Profile</span>
+            </DropdownMenuItem>
+            <DropdownMenuItem className="text-slate-300 hover:text-white hover:bg-[#223c49] cursor-pointer">
+              <span className="material-symbols-outlined mr-2 text-lg">settings</span>
+              <span>Settings</span>
+            </DropdownMenuItem>
+            <DropdownMenuItem className="text-slate-300 hover:text-white hover:bg-[#223c49] cursor-pointer">
+              <span className="material-symbols-outlined mr-2 text-lg">receipt_long</span>
+              <span>Billing</span>
+            </DropdownMenuItem>
             <DropdownMenuSeparator className="bg-[#223c49]" />
             <DropdownMenuItem
               onClick={() => signOut({ callbackUrl: "/" })}

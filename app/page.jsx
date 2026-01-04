@@ -1,16 +1,17 @@
 import Hero from "@/components/Hero"
 import TrustedBy from "@/components/TrustedBy"
 import Stats from "@/components/Stats"
-import Agents from "@/components/Agents"
+import HowItWorks from "@/components/HowItWorks"
 import Features from "@/components/Features"
-import Comparison from "@/components/Comparison"
+import DashboardPreview from "@/components/DashboardPreview"
 import Pricing from "@/components/Pricing"
 import Footer from "@/components/Footer"
 
 export const metadata = {
-  title: "AI Workforce Platform - Replace 2-5 Admin & Sales Roles",
+  title: "SEO.LeadsKe.Pro - Complete SEO Command Center for Kenya & Beyond",
   description:
-    "Agentic AI system for sales, operations, and admin. Calendar scheduling, lead qualification, onboarding, reporting, and operations management - 24/7.",
+    "All-in-one SEO platform: Keyword research, rank tracking, on-page audits, content strategy, backlink analysis, local SEO & competitor tracking. Dominate search rankings.",
+  keywords: "SEO Kenya, keyword research, rank tracking, SEO audit, backlink analysis, local SEO, competitor tracking",
 }
 
 export default function Home() {
@@ -19,9 +20,9 @@ export default function Home() {
       <Hero />
       <TrustedBy />
       <Stats />
-      <Agents />
+      <HowItWorks />
       <Features />
-      <Comparison />
+      <DashboardPreview />
       <Pricing />
       <Footer />
     </main>

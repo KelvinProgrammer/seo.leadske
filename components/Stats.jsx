@@ -1,34 +1,53 @@
 "use client"
 
-const platforms = [
-  { name: "YouTube", icon: "play_arrow", color: "text-red-500" },
-  { name: "Instagram", icon: "photo_camera", color: "text-pink-500" },
-  { name: "Twitter", icon: "flutter_dash", color: "text-blue-400" },
-  { name: "TikTok", icon: "music_note", color: "text-white" },
-  { name: "Twitch", icon: "videocam", color: "text-indigo-500" },
+const stats = [
+  {
+    number: "500+",
+    label: "Businesses",
+    description: "Trust our platform",
+    icon: "apartment",
+  },
+  {
+    number: "10M+",
+    label: "Keywords",
+    description: "Tracked daily",
+    icon: "key",
+  },
+  {
+    number: "50K+",
+    label: "Pages Audited",
+    description: "Per month",
+    icon: "description",
+  },
+  {
+    number: "98%",
+    label: "Uptime",
+    description: "Guaranteed SLA",
+    icon: "verified",
+  },
 ]
 
 export default function Stats() {
   return (
-    <section className="w-full border-y border-[#223c49] bg-[#182b34]/30 py-10">
-      <div className="w-full px-4 md:px-10 lg:px-40 flex justify-center">
-        <div className="max-w-[1280px] w-full flex flex-col items-center">
-          <p className="text-slate-400 text-sm font-bold uppercase tracking-widest text-center mb-8">
-            Trusted by 2,000+ top creators & brands
-          </p>
-
-          {/* Platform Logos */}
-          <div className="flex flex-wrap justify-center gap-8 md:gap-16 opacity-60 hover:opacity-100 grayscale hover:grayscale-0 transition-all duration-500">
-            {platforms.map((platform) => (
-              <div
-                key={platform.name}
-                className="flex items-center gap-2 text-white font-bold text-xl"
-              >
-                <span className={`material-symbols-outlined ${platform.color}`}>{platform.icon}</span>
-                {platform.name}
+    <section className="w-full py-16 bg-[#101c22]">
+      <div className="w-full px-6 md:px-12 lg:px-16">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 lg:gap-8">
+          {stats.map((stat, idx) => (
+            <div
+              key={idx}
+              className="relative group bg-[#182b34] border border-[#223c49] rounded-xl p-6 lg:p-8 text-center hover:border-primary/50 transition-all duration-300"
+            >
+              <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent rounded-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+              <div className="relative z-10">
+                <div className="w-12 h-12 mx-auto mb-4 rounded-lg bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-[#101c22] transition-colors">
+                  <span className="material-symbols-outlined text-2xl">{stat.icon}</span>
+                </div>
+                <div className="text-3xl lg:text-4xl font-black text-white mb-1">{stat.number}</div>
+                <div className="text-primary font-bold text-sm mb-1">{stat.label}</div>
+                <div className="text-slate-500 text-xs">{stat.description}</div>
               </div>
-            ))}
-          </div>
+            </div>
+          ))}
         </div>
       </div>
     </section>

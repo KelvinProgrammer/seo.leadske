@@ -18,8 +18,8 @@ export default function Navbar() {
 
   const navLinks = [
     { href: "#features", label: "Features" },
+    { href: "#how-it-works", label: "How It Works" },
     { href: "#pricing", label: "Pricing" },
-    { href: "#resources", label: "Resources" },
   ]
 
   return (
@@ -28,9 +28,11 @@ export default function Navbar() {
         {/* Logo */}
         <Link href="/" className="flex items-center gap-3 text-white cursor-pointer">
           <div className="flex items-center justify-center rounded-lg bg-primary/20 p-2 text-primary">
-            <span className="material-symbols-outlined">smart_toy</span>
+            <span className="material-symbols-outlined">trending_up</span>
           </div>
-          <h2 className="text-white text-xl font-bold leading-tight tracking-[-0.015em]">ViralEngine</h2>
+          <div className="flex flex-col">
+            <h2 className="text-white text-xl font-bold leading-tight tracking-[-0.015em]">SEO.LeadsKe<span className="text-primary">.Pro</span></h2>
+          </div>
         </Link>
 
         {/* Desktop Navigation */}

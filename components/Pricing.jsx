@@ -5,64 +5,73 @@ import Link from "next/link"
 const pricingPlans = [
   {
     name: "Starter",
-    price: "$19",
+    price: "$29",
     period: "/month",
-    description: "For individual creators",
+    description: "For small businesses & freelancers",
     cta: "Start Free Trial",
     features: [
-      "10 video analyses/month",
-      "Basic viral score insights",
-      "Auto-generated tags & keywords",
-      "AI summaries & key takeaways",
-      "Export to 1 format",
+      "1 website",
+      "500 keyword tracking",
+      "Weekly site audits",
+      "Basic rank tracking",
+      "Google Search Console integration",
+      "Email reports",
     ],
   },
   {
-    name: "Creator",
-    price: "$49",
+    name: "Professional",
+    price: "$79",
     period: "/month",
-    description: "For serious content creators",
+    description: "For growing businesses & agencies",
     cta: "Start Free Trial",
     highlighted: true,
     features: [
-      "Everything in Starter, plus...",
-      "50 video analyses/month",
-      "Advanced viral score breakdown",
-      "Repurpose to TikTok, Reels, Shorts",
-      "Trend tracking dashboard",
-      "Priority processing",
+      "5 websites",
+      "5,000 keyword tracking",
+      "Daily site audits",
+      "Advanced rank tracking",
+      "Competitor analysis (3 competitors)",
+      "Backlink monitoring",
+      "Content recommendations",
+      "Priority support",
     ],
   },
   {
-    name: "Agency",
-    price: "$149",
+    name: "Enterprise",
+    price: "$199",
     period: "/month",
-    description: "For teams & agencies",
+    description: "For agencies & large teams",
     cta: "Start Free Trial",
     features: [
-      "Everything in Creator, plus...",
-      "Unlimited video analyses",
-      "Multi-platform repurposing",
-      "Team collaboration (5 seats)",
+      "Unlimited websites",
+      "25,000 keyword tracking",
+      "Real-time site audits",
+      "Full competitor tracking (10+)",
+      "Local SEO & map pack tracking",
+      "White-label PDF reports",
       "API access",
-      "White-label exports",
-      "Dedicated support",
+      "Team collaboration (10 seats)",
+      "Dedicated account manager",
     ],
   },
 ]
 
 export default function Pricing() {
   return (
-    <section className="w-full py-20 bg-[#182b34]/30">
+    <section id="pricing" className="w-full py-20 bg-[#182b34]/30">
       <div className="w-full">
         <div className="flex flex-col gap-12">
           {/* Header */}
           <div className="flex flex-col gap-4 text-center items-center px-6">
+            <div className="inline-flex w-fit items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-bold text-primary mb-2">
+              <span className="material-symbols-outlined text-[16px]">payments</span>
+              <span>Simple Pricing</span>
+            </div>
             <h2 className="text-white tracking-tight text-3xl md:text-4xl lg:text-5xl font-black leading-tight">
-              Simple pricing for <span className="text-primary">every creator</span>
+              Plans for Every <span className="text-primary">Growth Stage</span>
             </h2>
             <p className="text-slate-400 text-lg font-normal leading-normal max-w-[720px]">
-              All plans include a 14-day free trial. No credit card required.
+              All plans include a 14-day free trial. No credit card required. Cancel anytime.
             </p>
           </div>
 
@@ -130,19 +139,40 @@ export default function Pricing() {
             ))}
           </div>
 
-          {/* Enterprise option */}
-          <div className="mx-6 lg:mx-16 text-center p-10 lg:p-12 bg-[#182b34] border border-[#223c49]">
+          {/* Custom Enterprise */}
+          <div className="mx-6 lg:mx-16 text-center p-10 lg:p-12 bg-[#182b34] border border-[#223c49] rounded-xl">
             <div className="flex items-center justify-center gap-2 mb-3">
               <span className="material-symbols-outlined text-primary text-3xl">corporate_fare</span>
-              <h3 className="text-2xl lg:text-3xl font-bold text-white">Enterprise</h3>
+              <h3 className="text-2xl lg:text-3xl font-bold text-white">Need a Custom Solution?</h3>
             </div>
             <p className="text-slate-400 mb-8 max-w-xl mx-auto">
-              Custom solutions for media companies, agencies, and large teams with advanced needs
+              For large agencies, enterprise clients, or custom integrations — let&apos;s build the perfect solution for your needs.
             </p>
             <button className="px-10 py-4 bg-white text-[#101c22] rounded-lg font-bold hover:bg-white/90 transition-all inline-flex items-center gap-2">
               <span className="material-symbols-outlined">calendar_today</span>
-              Contact Sales
+              Book a Demo
             </button>
+          </div>
+
+          {/* FAQ or Trust */}
+          <div className="px-6 lg:px-16">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {[
+                { icon: "lock", title: "Secure & Private", desc: "Your data is encrypted and never shared with third parties." },
+                { icon: "support_agent", title: "Expert Support", desc: "Our SEO experts are here to help you succeed." },
+                { icon: "autorenew", title: "Cancel Anytime", desc: "No long-term contracts. Cancel with one click." },
+              ].map((item, i) => (
+                <div key={i} className="flex items-start gap-4">
+                  <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+                    <span className="material-symbols-outlined text-primary text-xl">{item.icon}</span>
+                  </div>
+                  <div>
+                    <h4 className="text-white font-bold mb-1">{item.title}</h4>
+                    <p className="text-slate-400 text-sm">{item.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </div>

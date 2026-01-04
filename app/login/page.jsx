@@ -76,49 +76,46 @@ export default function LoginPage() {
     <main className="w-full min-h-screen bg-[#101c22] flex">
       {/* Left Side - Image/Hero */}
       <div className="hidden lg:flex lg:w-1/2 relative overflow-hidden">
-        {/* Background Image */}
-        <div
-          className="absolute inset-0 bg-cover bg-center"
-          style={{
-            backgroundImage: `url("https://lh3.googleusercontent.com/aida-public/AB6AXuApv_hYd0tl_7QYavmaS3Dl1phgrvViIXB29WIeV5STUwpBjw-2Yp534pH8y39XVmdtxN1GMmR5f3MzZReMj_CPf23t10ADquRkTiWVBeDewCM8ZMnoiah8P20j6xewdvG4lMsZzdiy0QHLKtVgV1P3T-SXv_soVTMliHfUWlGO9mF7wndrENZAVy1k0xxLSCjAwFmDXhVQV6qMJwGQbnzBx4HmXRcz0Yd0YNE4LHtXYQGnR8DA_6GT6GlfqVNCZz8T1FmJQH5FkJ85")`,
-          }}
-        ></div>
+        {/* Background Pattern */}
+        <div className="absolute inset-0 bg-[#0d1a20]">
+          <div className="absolute inset-0 bg-[linear-gradient(rgba(37,175,244,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(37,175,244,0.03)_1px,transparent_1px)] bg-[size:50px_50px]"></div>
+        </div>
 
         {/* Gradient Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-br from-[#101c22]/90 via-[#101c22]/70 to-primary/30"></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-[#101c22]/90 via-[#101c22]/70 to-primary/20"></div>
 
         {/* Content */}
         <div className="relative z-10 flex flex-col justify-between p-12 w-full">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3">
             <div className="flex items-center justify-center rounded-lg bg-primary/20 p-2.5 text-primary">
-              <span className="material-symbols-outlined text-2xl">smart_toy</span>
+              <span className="material-symbols-outlined text-2xl">trending_up</span>
             </div>
-            <span className="text-xl font-bold text-white">ViralEngine</span>
+            <span className="text-xl font-bold text-white">SEO.LeadsKe<span className="text-primary">.Pro</span></span>
           </Link>
 
           {/* Main Content */}
           <div className="max-w-md">
             <h1 className="text-4xl font-black text-white mb-6 leading-tight">
-              Turn your content into a <span className="text-primary">viral ecosystem</span>
+              Your SEO <span className="text-primary">Command Center</span> Awaits
             </h1>
             <p className="text-slate-300 text-lg mb-8 leading-relaxed">
-              AI-powered analysis that helps you understand, optimize, and scale your content across every platform.
+              Track your rankings, audit your site, analyze competitors, and dominate search results — all from one powerful dashboard.
             </p>
 
             {/* Stats */}
             <div className="grid grid-cols-3 gap-6">
               <div>
+                <div className="text-3xl font-black text-white">500+</div>
+                <p className="text-slate-400 text-sm">Businesses</p>
+              </div>
+              <div>
                 <div className="text-3xl font-black text-white">10M+</div>
-                <p className="text-slate-400 text-sm">Videos Analyzed</p>
+                <p className="text-slate-400 text-sm">Keywords Tracked</p>
               </div>
               <div>
-                <div className="text-3xl font-black text-white">50K+</div>
-                <p className="text-slate-400 text-sm">Creators</p>
-              </div>
-              <div>
-                <div className="text-3xl font-black text-white">87%</div>
-                <p className="text-slate-400 text-sm">Accuracy</p>
+                <div className="text-3xl font-black text-white">98%</div>
+                <p className="text-slate-400 text-sm">Uptime</p>
               </div>
             </div>
           </div>
@@ -126,15 +123,15 @@ export default function LoginPage() {
           {/* Testimonial */}
           <div className="bg-[#182b34]/80 backdrop-blur-sm border border-[#223c49] rounded-xl p-6">
             <p className="text-slate-300 italic mb-4">
-              "ViralEngine helped me 3x my views in just 2 months. The viral score predictions are incredibly accurate."
+              "SEO.LeadsKe.Pro helped us triple our organic traffic in 6 months. The insights are actionable and easy to understand."
             </p>
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-blue-600 flex items-center justify-center text-white font-bold">
-                JM
+              <div className="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-emerald-600 flex items-center justify-center text-white font-bold">
+                SM
               </div>
               <div>
-                <p className="text-white font-medium">Jake Morrison</p>
-                <p className="text-slate-400 text-sm">2.5M subscribers</p>
+                <p className="text-white font-medium">Sarah Mwangi</p>
+                <p className="text-slate-400 text-sm">Marketing Director, TechHub Kenya</p>
               </div>
             </div>
           </div>
@@ -148,15 +145,15 @@ export default function LoginPage() {
           <div className="lg:hidden flex justify-center mb-8">
             <Link href="/" className="flex items-center gap-3">
               <div className="flex items-center justify-center rounded-lg bg-primary/20 p-2.5 text-primary">
-                <span className="material-symbols-outlined text-2xl">smart_toy</span>
+                <span className="material-symbols-outlined text-2xl">trending_up</span>
               </div>
-              <span className="text-xl font-bold text-white">ViralEngine</span>
+              <span className="text-xl font-bold text-white">SEO.LeadsKe<span className="text-primary">.Pro</span></span>
             </Link>
           </div>
 
           <div className="text-center mb-8">
             <h2 className="text-3xl font-black text-white mb-2">Welcome back</h2>
-            <p className="text-slate-400">Sign in to your account to continue</p>
+            <p className="text-slate-400">Sign in to your SEO dashboard</p>
           </div>
 
           {generalError && (
@@ -312,7 +309,7 @@ export default function LoginPage() {
           <p className="text-center text-slate-400 text-sm mt-8">
             Don&apos;t have an account?{" "}
             <Link href="/signup" className="text-primary font-bold hover:text-primary/80 transition-colors">
-              Sign up free
+              Start free trial
             </Link>
           </p>
 

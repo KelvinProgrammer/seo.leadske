@@ -6,10 +6,10 @@ import { useRouter } from "next/navigation"
 import Link from "next/link"
 
 const features = [
-  { icon: "analytics", text: "AI-powered viral score predictions" },
-  { icon: "tag", text: "Smart tagging for maximum reach" },
-  { icon: "autorenew", text: "One-click content repurposing" },
-  { icon: "trending_up", text: "Real-time trend detection" },
+  { icon: "dashboard", text: "Complete SEO command center" },
+  { icon: "key", text: "Keyword research & rank tracking" },
+  { icon: "troubleshoot", text: "Technical site audits" },
+  { icon: "groups", text: "Competitor analysis & insights" },
 ]
 
 export default function SignUpPage() {
@@ -134,15 +134,15 @@ export default function SignUpPage() {
           <div className="lg:hidden flex justify-center mb-8">
             <Link href="/" className="flex items-center gap-3">
               <div className="flex items-center justify-center rounded-lg bg-primary/20 p-2.5 text-primary">
-                <span className="material-symbols-outlined text-2xl">smart_toy</span>
+                <span className="material-symbols-outlined text-2xl">trending_up</span>
               </div>
-              <span className="text-xl font-bold text-white">ViralEngine</span>
+              <span className="text-xl font-bold text-white">SEO.LeadsKe<span className="text-primary">.Pro</span></span>
             </Link>
           </div>
 
           <div className="text-center mb-8">
-            <h2 className="text-3xl font-black text-white mb-2">Start for free</h2>
-            <p className="text-slate-400">Create your account and go viral</p>
+            <h2 className="text-3xl font-black text-white mb-2">Start your free trial</h2>
+            <p className="text-slate-400">14 days free. No credit card required.</p>
           </div>
 
           {generalError && (
@@ -404,7 +404,7 @@ export default function SignUpPage() {
                 </>
               ) : (
                 <>
-                  Create Account
+                  Start Free Trial
                   <span className="material-symbols-outlined">arrow_forward</span>
                 </>
               )}
@@ -422,25 +422,22 @@ export default function SignUpPage() {
 
       {/* Right Side - Image/Hero */}
       <div className="hidden lg:flex lg:w-1/2 relative overflow-hidden">
-        {/* Background Image */}
-        <div
-          className="absolute inset-0 bg-cover bg-center"
-          style={{
-            backgroundImage: `url("https://lh3.googleusercontent.com/aida-public/AB6AXuBteg7f8evK2lCYBWBzO2laq401r_fBqc1fAek2tAnG7cExMehdIQE3XekU8OMUzwqX8z7mHo_k-ttZZzbZzIsvWsfuQ37Qdxts-CF37GZi25u7t4yI3CqXK83Eh5colBx05ZxCO3F0P5MtX41SD2ZWpbQ_zOao8moklTzi0T4UITsIiWEkZgAJHYc4zUx08JLFRDL69D8uynYdAlk7rsctc1nY2p8dHLibMtMSSMChD-qznMQWMEn0NCR8nhD67hEPbgzxp-0L5I0e")`,
-          }}
-        ></div>
+        {/* Background Pattern */}
+        <div className="absolute inset-0 bg-[#0d1a20]">
+          <div className="absolute inset-0 bg-[linear-gradient(rgba(37,175,244,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(37,175,244,0.03)_1px,transparent_1px)] bg-[size:50px_50px]"></div>
+        </div>
 
         {/* Gradient Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-bl from-[#101c22]/90 via-[#101c22]/70 to-primary/30"></div>
+        <div className="absolute inset-0 bg-gradient-to-bl from-[#101c22]/90 via-[#101c22]/70 to-primary/20"></div>
 
         {/* Content */}
         <div className="relative z-10 flex flex-col justify-between p-12 w-full">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3">
             <div className="flex items-center justify-center rounded-lg bg-primary/20 p-2.5 text-primary">
-              <span className="material-symbols-outlined text-2xl">smart_toy</span>
+              <span className="material-symbols-outlined text-2xl">trending_up</span>
             </div>
-            <span className="text-xl font-bold text-white">ViralEngine</span>
+            <span className="text-xl font-bold text-white">SEO.LeadsKe<span className="text-primary">.Pro</span></span>
           </Link>
 
           {/* Main Content */}
@@ -451,10 +448,10 @@ export default function SignUpPage() {
             </div>
 
             <h1 className="text-4xl font-black text-white mb-6 leading-tight">
-              Join 50,000+ creators going <span className="text-primary">viral</span>
+              Dominate Search Rankings in <span className="text-primary">Kenya & Beyond</span>
             </h1>
             <p className="text-slate-300 text-lg mb-8 leading-relaxed">
-              Start analyzing your content in minutes. No credit card required.
+              Start analyzing your website in minutes. No credit card required.
             </p>
 
             {/* Features */}
@@ -478,7 +475,7 @@ export default function SignUpPage() {
                 {[1, 2, 3, 4, 5].map((i) => (
                   <div
                     key={i}
-                    className="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-blue-600 border-2 border-[#182b34] flex items-center justify-center text-white font-bold text-xs"
+                    className="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-emerald-600 border-2 border-[#182b34] flex items-center justify-center text-white font-bold text-xs"
                   >
                     {String.fromCharCode(64 + i)}
                   </div>
@@ -490,11 +487,11 @@ export default function SignUpPage() {
                     <span key={i} className="material-symbols-outlined text-lg">star</span>
                   ))}
                 </div>
-                <p className="text-slate-400 text-sm">from 2,000+ reviews</p>
+                <p className="text-slate-400 text-sm">Trusted by 500+ businesses</p>
               </div>
             </div>
             <p className="text-white font-medium">
-              "The best investment I've made for my content strategy."
+              "The best SEO investment we&apos;ve made. Our traffic increased by 300% in 6 months."
             </p>
           </div>
         </div>

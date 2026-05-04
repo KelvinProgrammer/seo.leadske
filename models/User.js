@@ -1,3 +1,4 @@
+// models/User.js
 import { connectToDatabase } from "@/lib/db"
 import { ObjectId } from "mongodb"
 import bcrypt from "bcryptjs"
